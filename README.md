@@ -17,11 +17,7 @@ transparent and semi-transparent broken glass fragments.
   integrity, optimizer sensitivity, component ablation, and latency experiments.
 - `splits/` — train/test manifests and the flagged same-scene image lists used
   in the split integrity analysis.
-- `weights/` — trained weights for GlassDet-YOLO and the YOLO-family baselines
-  (YOLOv8-seg, YOLOv11-seg). Mask R-CNN and FastSAM appear in the paper as
-  reference baselines and are not redistributed here; FastSAM is evaluated
-  zero-shot from its public checkpoint, and Mask R-CNN follows the standard
-  Detectron2 configuration described in the paper.
+- `weights/` — trained model weights are hosted on Kaggle: https://www.kaggle.com/datasets/amiski/synthetic-broken-glass-on-conveyor-belt
 
 ## Dataset
 Real images: https://www.kaggle.com/datasets/burakyasinartiran/brokenglasspiecesdetection
