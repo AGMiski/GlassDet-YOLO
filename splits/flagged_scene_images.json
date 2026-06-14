@@ -1,0 +1,61 @@
+{
+  "tier_sizes": {
+    "1": 9,
+    "2": 18,
+    "3": 27
+  },
+  "flagged_T1": [
+    "823_jpg.rf.c2e2a4fb6fb44861e2285a2511efe427.jpg",
+    "860_jpg.rf.8f808dad4719fe55dae6953ff70c9e99.jpg",
+    "468_jpg.rf.d2d9a538a460a1e260a702466f9c09e7.jpg",
+    "730_jpg.rf.8a8a638929f883436cf98f71a5095680.jpg",
+    "929_jpg.rf.cf281e7d9a1f30bd89528315a987da1d.jpg",
+    "797_jpg.rf.9346e77f58f4043745f14876b9818be3.jpg",
+    "937_jpg.rf.952b74caaf8a38f9f1512be4aa660878.jpg",
+    "53_jpg.rf.3246d21ae4fc6e6842787eb2abb3b391.jpg",
+    "79_jpg.rf.5dc90e01feaff74df015820342979ede.jpg"
+  ],
+  "flagged_T2": [
+    "623_jpg.rf.cef74979016c19774beb7e5cdfeaa641.jpg",
+    "902_jpg.rf.8e4ee318044cae77de4aae861b79eff8.jpg",
+    "965_jpg.rf.ffa81e8b3a472b922804b10d3f5ec414.jpg",
+    "863_jpg.rf.105d69087cdbf783e9189ae5eac5eac6.jpg",
+    "555_jpg.rf.0b2b41885d6a7d38d4b107445f7fc51e.jpg",
+    "755_jpg.rf.92b904598958740bcfb577b1ecb22440.jpg",
+    "842_jpg.rf.18658f1b60177a992575945f1a95416e.jpg",
+    "987_jpg.rf.7e760e500113368e3d20db81fe9cf0b5.jpg",
+    "941_jpg.rf.3a0babb1e16550be302f8b4d281adb8a.jpg",
+    "690_jpg.rf.2e621f3d9c0d59a804f346deb7ef4cf7.jpg",
+    "616_jpg.rf.8d2a96669694a8490440dfc3a0434dcf.jpg",
+    "404_jpg.rf.fab74fa5809fa2b036a0ca40f5266389.jpg",
+    "773_jpg.rf.6e6d4bce965a3651d74bc12f7972145e.jpg",
+    "191_jpg.rf.eada33bad9dfba73bcacf4fcd4b145cd.jpg",
+    "847_jpg.rf.7e1d0fa067d014cde7ab22e5e4ee3994.jpg",
+    "565_jpg.rf.2ac04dac7eae3f7859ba31d1793de1ed.jpg",
+    "638_jpg.rf.db958be12932e66b20c2466df8ff4303.jpg",
+    "947_jpg.rf.2471538da89c21cf7302446eb4c95ff8.jpg"
+  ],
+  "results": [
+    {
+      "model": "GlassDet-YOLO-s",
+      "full": 0.966,
+      "excl_T1": 0.9641,
+      "excl_T12": 0.9555,
+      "excl_T123": 0.9427
+    },
+    {
+      "model": "YOLOv11s-seg",
+      "full": 0.9523,
+      "excl_T1": 0.9499,
+      "excl_T12": 0.9416,
+      "excl_T123": 0.9417
+    },
+    {
+      "model": "YOLOv8s-seg",
+      "full": 0.9596,
+      "excl_T1": 0.9568,
+      "excl_T12": 0.9445,
+      "excl_T123": 0.9435
+    }
+  ]
+}

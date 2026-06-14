@@ -1,0 +1,10 @@
+# Training configuration for all YOLO-family models (paper Table 4).
+# Used with the Ultralytics framework. Identical settings across models
+# ensure the comparison reflects architecture, not tuning.
+optimizer: AdamW
+lr0: 0.001
+epochs: 150
+batch: 16
+imgsz: 640
+seed: 0
+# Augmentation and remaining defaults follow the paper's Table 5.
